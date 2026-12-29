@@ -1,0 +1,6 @@
+SAGETV_IMAGELOADER_1 {
+  global:
+    JNI_OnLoad;
+    Java_sage_media_image_ImageLoader_*;
+  local: *;
+};
